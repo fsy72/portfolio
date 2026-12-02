@@ -1,6 +1,6 @@
-# Portfolio
+# Portfolio de Fallou SY
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.2.1.
+Portfolio professionnel : [fsy72.github.io/portfolio](https://fsy72.github.io/portfolio/).
 
 ## Development server
 
@@ -11,6 +11,17 @@ ng serve
 ```
 
 Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+
+## Docker
+
+L'application peut être construite puis servie par Nginx dans un conteneur :
+
+```bash
+docker build -t portfolio-fallou .
+docker run --rm -p 8080:80 portfolio-fallou
+```
+
+Ouvrez ensuite `http://localhost:8080/`. La configuration Nginx assure aussi le bon fonctionnement des routes Angular après actualisation.
 
 ## Code scaffolding
 

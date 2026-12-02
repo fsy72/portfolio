@@ -25,7 +25,7 @@ export class Competences {
     { 'competence':'PHP / Laravel', 'niveau':90 },
     { 'competence':'Node.js / Socket.IO', 'niveau':70 },
     { 'competence':'React / Angular / jQuery', 'niveau':80 },
-    { 'competence':'Git / Linux / VS Code', 'niveau':82 },
+    { 'competence':'Docker / Git / Linux / VS Code', 'niveau':82 },
   ];
 
 
