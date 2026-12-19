@@ -28,6 +28,11 @@ export class Competences {
     { 'competence':'Docker / Git / Linux / VS Code', 'niveau':82 },
   ];
 
+  readonly dataIA = [
+    'Pandas', 'NumPy', 'scikit-learn', 'TF-IDF', 'NLP / TAL',
+    'Meta-learning', 'Power BI', 'DAX', 'Apache Hop'
+  ];
+
 
   getNiveau(niveau: number) {
     if(niveau > 70)

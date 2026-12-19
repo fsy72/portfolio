@@ -10,6 +10,22 @@ import { Component } from '@angular/core';
 export class Projets {
   readonly projets = [
     {
+      'nameProject':'Sélection dynamique de classifieurs',
+      'image':'images/meta_learning.svg',
+      'hrefExplore':'#',
+      'hrefGithub':'',
+      'description':'Système de sélection dynamique de classifieurs par meta-learning avec k-NN, évalué sur le jeu de données Dry Bean (Macro-F1 : 0,928). Une application Flask permet d’exploiter le modèle.',
+      'outils':[ 'Python', 'scikit-learn', 'Flask', 'k-NN' ]
+    },
+    {
+      'nameProject':'Synthèse vocale en wolof',
+      'image':'images/wolof_tts.svg',
+      'hrefExplore':'#',
+      'hrefGithub':'https://github.com/fsy72/wolof_tts',
+      'description':'Mémoire de Master et interface de test autour de la synthèse vocale en wolof, pour explorer les approches Text-to-Speech et le traitement automatique du langage.',
+      'outils':[ 'NLP / TAL', 'Text-to-Speech', 'JavaScript' ]
+    },
+    {
       'nameProject':'FieldTask Pro',
       'image':'images/fieldtask_pro.svg',
       'hrefExplore':'#',

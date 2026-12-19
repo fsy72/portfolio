@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="title desc">
+  <title id="title">Illustration de synthèse vocale en wolof</title><desc id="desc">Ondes sonores reliant du texte à une sortie audio</desc>
+  <defs><linearGradient id="bg" x1="0" x2="1"><stop stop-color="#0c4a6e"/><stop offset="1" stop-color="#0f766e"/></linearGradient></defs><rect width="800" height="480" rx="32" fill="url(#bg)"/>
+  <rect x="72" y="135" width="220" height="170" rx="20" fill="#fff" opacity=".95"/><text x="105" y="205" font-family="Arial, sans-serif" font-size="35" font-weight="700" fill="#0f766e">Wolof</text><text x="105" y="250" font-family="Arial, sans-serif" font-size="22" fill="#475569">Texte → parole</text>
+  <g fill="none" stroke="#99f6e4" stroke-linecap="round" stroke-width="12"><path d="M355 240h25m22-55v110m32-85v60m32-105v150m32-78v12m32-75v130m32-95v60m32-110v160m32-105v50"/></g>
+  <circle cx="660" cy="240" r="84" fill="#fff" opacity=".95"/><path d="M640 215v50l42 26v-102zm-22 5h-23c-13 0-23 10-23 23v-6c0 13 10 23 23 23h23z" fill="#0f766e"/>
+  <text x="72" y="410" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#fff">NLP / TAL · Text-to-Speech</text>
+</svg>
